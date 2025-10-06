@@ -1,0 +1,31 @@
+{
+  "name": "acme-widget-basket",
+  "version": "1.0.0",
+  "description": "Acme Widget Co shopping basket system with delivery charges and special offers",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/cli.js",
+    "test": "npm run build && node dist/cli.js test",
+    "demo": "npm run build && node dist/cli.js demo",
+    "examples": "npm run build && node dist/cli.js examples",
+    "clean": "rm -rf dist",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "typescript",
+    "shopping-basket",
+    "ecommerce",
+    "strategy-pattern",
+    "dependency-injection"
+  ],
+  "author": "test",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.19.17",
+    "typescript": "^5.9.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
